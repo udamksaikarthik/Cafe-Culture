@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p assets/images)",
+      "Bash(mv \"assets/Cafe Entrance/cafe Entrance landscape photo.jpg\" \"assets/images/cafe-entrance-landscape.jpg\")",
+      "Bash(mv \"assets/Cafe Entrance/cafe- entrance - portrait.jpg\" \"assets/images/cafe-entrance-portrait.jpg\")",
+      "Bash(mv \"assets/Cakes/bakewell-tart-landscape nice image.jpg\" \"assets/images/bakewell-tart.jpg\")",
+      "Bash(mv \"assets/Cakes/homemade-cake \\(1\\).jpg\" \"assets/images/homemade-cake-1.jpg\")"
+    ]
+  }
+}
